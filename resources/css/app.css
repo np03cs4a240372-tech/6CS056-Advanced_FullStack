@@ -7,3 +7,95 @@
     --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
 }
+
+@layer components {
+    main h1 {
+        @apply mb-6 text-3xl font-bold tracking-tight text-gray-900;
+    }
+
+    main h2 {
+        @apply mb-4 text-xl font-semibold text-gray-800;
+    }
+
+    main p {
+        @apply mb-3 leading-7 text-gray-700;
+    }
+
+    main a {
+        @apply text-blue-600 hover:text-blue-800 hover:underline;
+    }
+
+    main form {
+        @apply space-y-4;
+    }
+
+    main label {
+        @apply mb-1 block text-sm font-medium text-gray-700;
+    }
+
+    main input:not([type="checkbox"]):not([type="radio"]),
+    main select,
+    main textarea {
+        @apply block w-full rounded-lg border border-gray-300 bg-white px-3 py-2 text-gray-900 shadow-sm outline-none transition;
+        @apply focus:border-blue-500 focus:ring-2 focus:ring-blue-200;
+    }
+
+    main input[type="checkbox"],
+    main input[type="radio"] {
+        @apply mr-2 accent-blue-600;
+    }
+
+    main textarea {
+        @apply min-h-24 resize-y;
+    }
+
+    main button,
+    main .btn {
+        @apply inline-flex cursor-pointer items-center justify-center rounded-lg bg-blue-600 px-4 py-2 font-medium text-white shadow-sm transition;
+        @apply hover:bg-blue-700 disabled:cursor-not-allowed disabled:opacity-50;
+    }
+
+    main .btn-secondary {
+        @apply bg-gray-200 text-gray-800 hover:bg-gray-300;
+    }
+
+    main button[type="submit"]:not(.btn) {
+        @apply bg-blue-600 text-white hover:bg-blue-700;
+    }
+
+    main table {
+        @apply w-full border-collapse text-left text-sm;
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    main thead,
+    main tbody {
+        @apply w-full;
+    }
+
+    main th {
+        @apply bg-gray-100 px-4 py-3 font-semibold text-gray-700;
+    }
+
+    main td {
+        @apply border-t border-gray-200 px-4 py-3 text-gray-700;
+    }
+
+    main tbody tr:hover {
+        @apply bg-gray-50;
+    }
+
+    main .success {
+        @apply mb-5 rounded-lg border border-green-200 bg-green-50 px-4 py-3 text-green-800;
+    }
+
+    main .errors {
+        @apply mb-5 list-disc rounded-lg border border-red-200 bg-red-50 px-8 py-3 text-red-700;
+    }
+
+    main .form-group {
+        @apply my-5 max-w-xl;
+    }
+}
